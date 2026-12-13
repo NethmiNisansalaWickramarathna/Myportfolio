@@ -7,7 +7,7 @@ This repository contains the front-end code that showcases my IT journey, softwa
 ## ✨ Features
 * **Responsive Design:** Fully optimized for desktop, tablet, and mobile viewing using modern CSS.
 * **Dynamic Project Filtering:** Easily sort through my Web Apps, Desktop Apps, and CLI Scripts using JavaScript DOM manipulation.
-* **Integrated AI Chatbot:** A custom-built floating assistant that answers questions about my work, including my Unity games (like FoxRunner), my tech stack, and my document service, KN Docs.
+* **Integrated AI Chatbot:** A custom-built floating assistant that answers questions about my work, including my Unity games (like FoxRunner), my tech stack, and my document service, KN Tech SolutionS.
 * **Modern UI/UX:** Clean, professional aesthetics with a sticky navigation bar and interactive hover effects.
 
 ## 🛠️ Tech Stack
