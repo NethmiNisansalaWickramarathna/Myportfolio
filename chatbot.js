@@ -7,7 +7,7 @@ const chatbotHTML = `
             <button id="closeChat">✖</button>
         </div>
         <div class="chat-box" id="chatBox">
-            <div class="chat-msg bot-msg">Hello! I'm Nisansala's AI assistant. You can ask me about his Unity games, KN Docs, or his education. How can I help?</div>
+            <div class="chat-msg bot-msg">Hello! I'm Nisansala's AI assistant. You can ask me about his Unity games, KN Tech SolutionS, or his education. How can I help?</div>
         </div>
         <div class="chat-input-area">
             <input type="text" id="chatInput" placeholder="Type a message...">
@@ -37,8 +37,8 @@ function getBotResponse(input) {
     
     if (text.includes("game") || text.includes("unity") || text.includes("foxrunner") || text.includes("c#")) {
         return "Nisansala is a passionate Unity developer! He has built games like FoxRunner using C#. You can view them in the 'Games' section.";
-    } else if (text.includes("kn docs") || text.includes("cv") || text.includes("assignment") || text.includes("typing")) {
-        return "KN Docs is Nisansala's professional document service. He offers ATS-friendly CV creation and assignment structuring. Check out the 'KN Docs' page!";
+    } else if (text.includes("kn tech solutions") || text.includes("cv") || text.includes("assignment") || text.includes("typing")) {
+        return "KN Tech Solutions is Nisansala's professional document service. He offers ATS-friendly CV creation and assignment structuring. Check out the 'KN Tech Solutions' page!";
     } else if (text.includes("education") || text.includes("degree") || text.includes("bit") || text.includes("moratuwa")) {
         return "He completed his A/L exams in 2023 in the Commerce stream, and boldly transitioned into IT. He is currently pursuing his BIT at the University of Moratuwa.";
     } else if (text.includes("skills") || text.includes("stack") || text.includes("laravel") || text.includes("python") || text.includes("linux")) {
